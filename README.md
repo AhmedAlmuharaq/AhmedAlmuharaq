@@ -1,15 +1,10 @@
-<!-- Banner — replace images/banner.png with your Gemini-generated image -->
 <div align="center">
-  <img src="images/banner.png" alt="Ahmed Almuharaq" width="100%"/>
+  <img src="images/banner.png" alt="Ahmed Almuharaq — IoT Engineer & AI Developer" width="100%"/>
 </div>
 
 <br/>
 
 <div align="center">
-
-# Ahmed Almuharaq
-
-### IoT Engineer · AI Developer · M1 IoT @ Université Marie et Louis Pasteur
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ahmedalmuharaq.github.io-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://ahmedalmuharaq.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed_Almuharaq-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/almuharaqa/)
@@ -22,9 +17,9 @@
 
 I'm a **Master 1 IoT student** at Université Marie et Louis Pasteur (Montbéliard, France), building at the intersection of embedded systems, distributed algorithms, and AI.
 
-My work covers the full stack — from C++ sensor firmware and Android apps to LangChain multi-agent systems and real-time IoT dashboards. I'm especially interested in systems that sense, reason, and act autonomously.
+My work covers the full stack — from C++ sensor firmware and Android apps, to LangChain multi-agent systems and real-time IoT dashboards. I'm especially interested in systems that sense, reason, and act autonomously.
 
-- Currently working on **medical AI multi-agent systems** and **smart warehouse automation**
+- Working on **medical AI multi-agent systems** and **smart warehouse automation**
 - Studying **distributed algorithms**, **predictive & generative AI**, and **mobile applications**
 - Open to internship and research opportunities in IoT / AI / embedded systems
 
@@ -32,101 +27,91 @@ My work covers the full stack — from C++ sensor firmware and Android apps to L
 
 ## Tech Stack
 
-### Languages
+<div align="center">
+  <img src="images/tech-stack.png" alt="Tech Stack" width="80%"/>
+</div>
+
+<br/>
+
+<div align="center">
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-
-### AI & Machine Learning
-![Python](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-E84D3D?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
 ![Mistral AI](https://img.shields.io/badge/Mistral_AI-FF7000?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-RAG-4285F4?style=flat-square&logo=meta&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS_RAG-4285F4?style=flat-square&logo=meta&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-E84D3D?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-### IoT & Embedded
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-Mosquitto-660066?style=flat-square)
 ![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=nodered&logoColor=white)
-
-### Data & DevOps
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+</div>
 
 ---
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%">
-
 ### 🏥 Medical AI Multi-Agent System
-A production-grade medical platform for **diabetes risk assessment**. 6 specialised LangChain agents orchestrated by a Mistral router — XGBoost prediction, SHAP explainability, FAISS RAG, structured clinical reports, and a Streamlit dashboard.
 
-[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github)](https://github.com/AhmedAlmuharaq/medical-multiagent)
-`Python` `LangChain` `XGBoost` `FAISS` `Streamlit`
+<div align="center">
+  <img src="images/medical-ai.png" alt="Medical AI Multi-Agent System" width="75%"/>
+</div>
 
-</td>
-<td width="50%">
+A production-grade platform for **diabetes risk assessment**. Six specialised LangChain agents — Data, XGBoost Prediction, RAG Knowledge Retrieval, LLM Explanation, Clinical Alerts, and SHAP Analysis — orchestrated by a Mistral intent router with conversation memory. Deployed as a Streamlit dashboard.
 
-### 🤖 ML & Generative AI Portfolio
-6 predictive ML labs + 5 generative AI labs. Covers Pandas, K-Means, Random Forest, XGBoost, Time Series, Mistral API, RAG/FAISS, LangChain Agents, and multimodal pipelines (TTS, Vision, Image Gen).
+[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedAlmuharaq/medical-multiagent)
+`Python` `LangChain` `XGBoost` `FAISS` `SHAP` `Streamlit` `Pydantic`
 
-[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github)](https://github.com/AhmedAlmuharaq/ml-generative-ai-labs)
-`Python` `Jupyter` `LangChain` `Mistral` `FAISS`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🔥 Wildfire Smoke Localization App
-Android app that fuses **GPS + compass + accelerometer** to compute the geographic coordinates of smoke and pre-fills an SMS to emergency services — all in real time via CameraX.
-
-[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github)](https://github.com/AhmedAlmuharaq/Wildfire-Smoke-Localization-App)
-`Java` `Android` `CameraX` `MQTT` `GPS`
-
-</td>
-<td width="50%">
+---
 
 ### 🏭 Hybrid IoT Smart Warehouse
-Fully containerised IoT platform: ESP32 + Nano 33 IoT → MQTT → Node-RED → InfluxDB → Grafana. Autonomous logic: PIR night security, ultrasonic auto-door, flood detection, and IMU vibration predictive maintenance.
 
-[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github)](https://github.com/AhmedAlmuharaq/Hybrid-IoT-Live-Control-Center-Smart-Warehouse)
-`JavaScript` `Docker` `MQTT` `Node-RED` `Grafana`
+<div align="center">
+  <img src="images/smart-warehouse.png" alt="Hybrid IoT Smart Warehouse" width="75%"/>
+</div>
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+A fully containerised IoT platform for warehouse automation. ESP32 sensors + Arduino Nano 33 IoT publish via MQTT → Node-RED automation → InfluxDB → Grafana. Autonomous logic: PIR night-mode security, ultrasonic auto-door (< 50 cm), flood detection, and IMU vibration predictive maintenance (Magnitude = √x²+y²+z²).
 
-### 🚁 DroneAndRooms
-Qt/C++ simulation of distributed drone navigation in a Voronoi-partitioned space. Drones autonomously route through polygon rooms using Floyd-Warshall shortest paths and a 4-state finite automaton.
+[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedAlmuharaq/Hybrid-IoT-Live-Control-Center-Smart-Warehouse)
+`JavaScript` `Docker` `MQTT` `Node-RED` `InfluxDB` `Grafana` `ESP32`
 
-[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github)](https://github.com/AhmedAlmuharaq/DroneAndRooms-Ahmed)
-`C++` `Qt6` `Voronoi` `Floyd-Warshall` `Doxygen`
+---
 
-</td>
-<td width="50%">
+### 🤖 ML & Generative AI Portfolio
 
-### 🌐 Portfolio Website
-Personal portfolio site showcasing all projects, skills, and academic background.
+6 predictive ML labs (Pandas, K-Means, Random Forest, XGBoost, Regression/CV, Time Series) + 5 generative AI labs (Mistral API, Structured Outputs, RAG/FAISS, LangChain Agents, Multimodal Pipelines). All converging into the medical capstone.
 
-[![Visit](https://img.shields.io/badge/Visit_Site-0A0A0A?style=flat-square&logo=github)](https://ahmedalmuharaq.github.io)
-`HTML` `CSS` `JavaScript`
+[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedAlmuharaq/ml-generative-ai-labs)
+`Python` `Jupyter` `LangChain` `Mistral` `FAISS` `XGBoost` `ARIMA`
 
-</td>
-</tr>
-</table>
+---
+
+### 🔥 Wildfire Smoke Localization App
+
+Native Android app for firefighters. Fuses **GPS + compass + accelerometer** to compute smoke coordinates via great-circle navigation, then pre-fills an emergency SMS — all live on the camera feed.
+
+[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedAlmuharaq/Wildfire-Smoke-Localization-App)
+`Java` `Android` `CameraX` `GPS` `Sensor Fusion`
+
+---
+
+### 🚁 DroneAndRooms — Distributed Navigation Simulator
+
+Qt/C++ simulation of drones navigating autonomously through Voronoi-partitioned rooms using Floyd-Warshall shortest paths and a 4-state finite automaton.
+
+[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedAlmuharaq/DroneAndRooms-Ahmed)
+`C++17` `Qt6` `Voronoi` `Floyd-Warshall` `Delaunay`
 
 ---
 
@@ -155,6 +140,6 @@ Personal portfolio site showcasing all projects, skills, and academic background
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://ahmedalmuharaq.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-AhmedAlmuharaq-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AhmedAlmuharaq)
 
-**📍 Montbéliard, France · 🎓 M1 IoT · 📬 Open to opportunities**
+**📍 Montbéliard, France &nbsp;·&nbsp; 🎓 M1 IoT &nbsp;·&nbsp; 📬 Open to opportunities**
 
 </div>
