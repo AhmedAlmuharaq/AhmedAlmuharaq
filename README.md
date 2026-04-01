@@ -88,6 +88,15 @@ A fully containerised IoT platform for warehouse automation. ESP32 sensors + Ard
 
 ---
 
+### 🚆 IntelliTransport — 25-Agent AI Transportation System
+
+A production-grade, real-time transportation intelligence platform. 25 specialized AI agents in 4 layers (LangGraph) monitor, predict, and optimize national transport networks across France. Features multi-modal route planning (car/train/bus), real Evolity bus and SNCF data, CO2 tracking, and a live Mission Control dashboard.
+
+[![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedAlmuharaq/TransportProject)
+`Python` `FastAPI` `LangGraph` `React` `Leaflet.js` `Claude` `Gemini` `Mistral` `SNCF GTFS` `ChromaDB`
+
+---
+
 ### 🤖 ML & Generative AI Portfolio
 
 6 predictive ML labs (Pandas, K-Means, Random Forest, XGBoost, Regression/CV, Time Series) + 5 generative AI labs (Mistral API, Structured Outputs, RAG/FAISS, LangChain Agents, Multimodal Pipelines). All converging into the medical capstone.
@@ -112,6 +121,29 @@ Qt/C++ simulation of drones navigating autonomously through Voronoi-partitioned 
 
 [![Repo](https://img.shields.io/badge/View_Repo-0A0A0A?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedAlmuharaq/DroneAndRooms-Ahmed)
 `C++17` `Qt6` `Voronoi` `Floyd-Warshall` `Delaunay`
+
+---
+
+## All Repositories
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [🚆 TransportProject](https://github.com/AhmedAlmuharaq/TransportProject) | 25-Agent AI Transportation System — LangGraph, real-time routing, SNCF, Evolity buses | Python · FastAPI · React · LangGraph |
+| [🏥 medical-multiagent](https://github.com/AhmedAlmuharaq/medical-multiagent) | Medical AI platform for diabetes risk — 6 LangChain agents, XGBoost, RAG, SHAP, Streamlit | Python · LangChain · FAISS · XGBoost |
+| [🤖 ml-generative-ai-labs](https://github.com/AhmedAlmuharaq/ml-generative-ai-labs) | M1 IoT lab portfolio — 6 predictive ML labs + 5 generative AI labs (RAG, agents, multimodal) | Python · Jupyter · Mistral · LangChain |
+| [🏭 Hybrid-IoT-Smart-Warehouse](https://github.com/AhmedAlmuharaq/Hybrid-IoT-Live-Control-Center-Smart-Warehouse) | Fully containerised IoT warehouse — ESP32 + MQTT + Node-RED + InfluxDB + Grafana | JavaScript · Docker · MQTT · ESP32 |
+| [🏠 Hybrid-IoT-Live-Control-Center](https://github.com/AhmedAlmuharaq/-Hybrid-IoT-Live-Control-Center) | Live IoT control center dashboard | JavaScript · IoT |
+| [🔥 Wildfire-Smoke-Localization-App](https://github.com/AhmedAlmuharaq/Wildfire-Smoke-Localization-App) | Android app for firefighters — GPS + compass + accelerometer to locate smoke and send emergency SMS | Java · Android · CameraX · GPS |
+| [🚁 DroneAndRooms-Ahmed](https://github.com/AhmedAlmuharaq/DroneAndRooms-Ahmed) | Qt/C++ drone navigation simulator — Voronoi rooms, Floyd-Warshall shortest paths, finite automaton | C++17 · Qt6 · Voronoi |
+| [📍 IoT-Positioning-Ecosystem](https://github.com/AhmedAlmuharaq/IoT-Positioning-Ecosystem) | IoT indoor positioning system | Java · IoT |
+| [📡 IoT.PTSA-final](https://github.com/AhmedAlmuharaq/IoT.PTSA-final) | IoT protocols and systems final project | C++ · IoT |
+| [🏠 Smart-Home-Using-loT](https://github.com/AhmedAlmuharaq/Smart-Home-Using-loT) | Smart home prototype with Arduino & ESP32 integration | Arduino · ESP32 |
+| [📚 Library-Assistant](https://github.com/AhmedAlmuharaq/Library-Assistant) | Modern library management software | Java · JavaFX |
+| [🗺️ routing-algorithms-qt](https://github.com/AhmedAlmuharaq/routing-algorithms-qt) | Graph routing algorithms visualizer | C++ · Qt |
+| [🛰️ tp-gdal-1](https://github.com/AhmedAlmuharaq/tp-gdal-1) | Geospatial data processing with GDAL | C++ · GDAL |
+| [🖥️ cuda-video-unscrambler](https://github.com/AhmedAlmuharaq/cuda-video-unscrambler) | GPU-accelerated video processing with CUDA | CUDA · C++ |
+| [☁️ AHMEDTP-Infrastructure-Virtualization](https://github.com/AhmedAlmuharaq/AHMEDTP-Infrastructure-Virtualization) | Infrastructure virtualization lab work | DevOps |
+| [🌐 ahmedalmuharaq.github.io](https://github.com/AhmedAlmuharaq/ahmedalmuharaq.github.io) | My professional portfolio website | HTML · CSS |
 
 ---
 
